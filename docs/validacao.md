@@ -50,7 +50,7 @@ Outras provas:
 
 As telas de 320, 375, 768, 1440 e 1920 px foram olhadas na página, nos dois temas, e estão em `docs/evidencias/design/`.
 
-Não testado: `tests/confere_test.sh` inteiro, que compila os exercícios; `scripts/passos.py` e `scripts/midia.mjs` depois da troca de nomes, que precisam da VM; o job `page` no Linux, que depende do push; Safari, celular de verdade e leitor de tela.
+Não testado: `tests/confere_test.sh` inteiro, que compila os exercícios; `scripts/passos.py` e `scripts/midia.mjs` depois da troca de nomes, que precisam da VM; Safari, celular de verdade e leitor de tela. O job `page` passou no Linux depois do envio, com 303 casos: execução [51765857929](https://github.com/edsuuu/stepinto/actions/runs/51765857929).
 
 ### Letra um fio mais larga (2026-12-25)
 
@@ -61,7 +61,7 @@ No CI, em `ubuntu-24.04`, dois dos 297 casos falharam, só no WebKit: os 54 pass
 | `npx playwright test -g "fio mais larga"`, com o estilo de antes | Chromium e Firefox passaram; WebKit falhou nos dois tamanhos: 1 `escondido` em 768 px e 13 `valor esmagado` em 1440 px |
 | O mesmo comando, com o conserto | passou nos três motores |
 | `npx playwright test` | 303 casos, 101 em cada motor, todos passaram, em 9,3 min |
-| A suíte no Linux, com o conserto | não executado: depende do próximo envio ao CI |
+| A suíte no Linux, com o conserto | 303 casos, todos passaram: execução [51765857929](https://github.com/edsuuu/stepinto/actions/runs/51765857929) |
 
 ## Troca de nome e página nova (2026-12-23)
 
@@ -77,7 +77,7 @@ No CI, em `ubuntu-24.04`, dois dos 297 casos falharam, só no WebKit: os 54 pass
 | Página | Chrome sem janela, `file://`, 375, 768 e 1440 px, claro e escuro | sem rolagem lateral, console vazio, 0 animações com movimento reduzido, primeira parada legível sem JavaScript |
 | Teclado | Tab pela página inteira e Enter em `step` e `finish` | todo elemento da página com contorno; entra na linha 11 e volta para a 24. O foco dentro do vídeo é o do navegador |
 
-As telas daquela página foram trocadas pelas da página refeita. O CI com o nome novo ainda não rodou: depende do push. A numeração das linhas e a saída dos debuggers nas lições não mudaram com o nome, e o `tudo` acima confere as duas.
+As telas daquela página foram trocadas pelas da página refeita. O CI com o nome novo passou depois, na execução [51446695694](https://github.com/edsuuu/stepinto/actions/runs/51446695694). A numeração das linhas e a saída dos debuggers nas lições não mudaram com o nome, e o `tudo` acima confere as duas.
 
 ### Revisão da página no celular (2026-12-23)
 
@@ -132,7 +132,7 @@ As telas de 320, 375, 768 e 1440 px foram olhadas nos dois temas, na página e n
 
 O CI ganhou o job `page`, no Ubuntu, e a página só é publicada se ele passar.
 
-Não testado: o job `page` no Linux, que depende do push; a página publicada com estes consertos; Safari, celular de verdade e leitor de tela. Para reduzir o risco do Linux, 33 casos rodaram no Chromium numa cópia da página com Verdana e Menlo, de largura parecida com as fontes de lá, e passaram.
+O job `page` passou no Linux depois do envio (execução [51765857929](https://github.com/edsuuu/stepinto/actions/runs/51765857929)). A página publicada com estes consertos responde 200 e é igual à da `main`, mas não foi aberta em navegador depois do envio. Não testado: Safari, celular de verdade e leitor de tela. Antes do envio, para reduzir o risco do Linux, 33 casos rodaram no Chromium numa cópia da página com Verdana e Menlo, de largura parecida com as fontes de lá, e passaram.
 
 As lições são arquivos Markdown lidos no GitHub: o desenho delas é do GitHub e ficou fora deste teste.
 

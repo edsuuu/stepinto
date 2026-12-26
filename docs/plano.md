@@ -299,6 +299,6 @@ O 1 e o 3 são pedidos antes da T1. Nenhum deles para o plano; a tabela "O que �
 
 1. Ligar o modo desenvolvedor: `sudo DevToolsSecurity -enable` (pede a senha de administrador). Há um diálogo de senha do sistema aberto pelo teste das 20:20 da primeira rodada; pode cancelar.
 2. Conceder Gravação de Tela e o controle do Terminal e do VS Code para a T5 e a T8 gravarem prints e vídeo.
-3. Autorizar o download da imagem Debian arm64 (cerca de 400 MB, do site oficial, com sha512 conferido) para a VM do GDB. Sem isso o GDB só é provado no CI.
-4. Push para `edsuuu/stepinto` e ativação do GitHub Pages. É quando o CI roda pela primeira vez.
+3. Autorizar o download da imagem Debian arm64 (cerca de 400 MB, do site oficial, com sha512 conferido) para a VM do GDB. Sem isso o GDB só é provado no CI. **Resolvido:** a imagem foi baixada e o GDB rodou na VM.
+4. Push para `edsuuu/stepinto` e ativação do GitHub Pages. É quando o CI roda pela primeira vez. **Resolvido:** o CI passa e a página está no ar (execução [51765857929](https://github.com/edsuuu/stepinto/actions/runs/51765857929)).
 5. Opcional: confirmar a instalação das skills que a `find-skills` achou (`mohitmishra786/low-level-dev-skills@lldb` e `@rust-debugging`). O plano não depende delas.
